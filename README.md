@@ -64,18 +64,6 @@ pip install opencv-python deepface numpy scikit-learn
 
 ---
 
-## 🏗️ Project Structure
-
-```
-SmartFace-Access-System/
-│
-├── face_access.py                         # Main program
-├── authorized_faces/                      # Captured training images
-├── authorized_embeddings_deepface.pkl     # Saved embeddings
-├── temp_verify.jpg                        # Temporary runtime file
-└── README.md                              # Project documentation
-```
-
 ---
 
 ## 🧠 How It Works
@@ -99,7 +87,7 @@ Else → **Access Denied ❌**
 Run the system:
 
 ```bash
-python face_access.py
+python model.py
 ```
 
 Then choose from the menu:
